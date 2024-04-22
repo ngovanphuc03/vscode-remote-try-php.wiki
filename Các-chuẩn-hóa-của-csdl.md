@@ -1,3 +1,3 @@
-**NF1 (Normal Form 1): **
-Một bảng được coi là ở dạng NF1 nếu mỗi ô dữ liệu chỉ chứa một giá trị duy nhất, không phải là một tập hợp các giá trị hoặc một loạt các giá trị.
- 
+NF1 yêu cầu rằng mỗi ô dữ liệu trong bảng cơ sở dữ liệu phải chứa một giá trị duy nhất và không có nhiều hơn một giá trị.
+NF2 đòi hỏi mọi thuộc tính không phải khóa của bảng phải phụ thuộc hoàn toàn vào khóa chính của bảng đó.
+NF3 yêu cầu rằng mọi thuộc tính không phải khóa của bảng phải phụ thuộc trực tiếp vào khóa chính của bảng, không phụ thuộc vào các thuộc tính không phải khóa khác trong bảng.
